@@ -1,0 +1,60 @@
+# Compiled binaries
+*.exe
+*.out
+*.elf
+*.bin
+*.hex
+*.dll
+*.so
+*.a
+*.lib
+
+# Object files
+*.o
+*.obj
+
+# Build directories
+build/
+dist/
+Debug/
+Release/
+cmake-build-*/
+
+# Debug and coverage
+*.pdb
+*.dmp
+*.gcda
+*.gcno
+*.gcov
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.swp
+
+# IDE files
+.vs/
+.idea/
+.history/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Local course materials
+*.mp4
+*.mkv
+*.avi
+*.zip
+*.rar
+*.7z
+*.pdf
+*.pptx
